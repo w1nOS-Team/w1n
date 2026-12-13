@@ -1,0 +1,10 @@
+[package]
+name = "w1n"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+befli = "4.0.0-keys"
+equ = "1.1.1"
+reqwest = {version = "0.13.5", features = ["blocking"]}
+zip = "9.9.0"
